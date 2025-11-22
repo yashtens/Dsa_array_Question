@@ -1,0 +1,12 @@
+package Array_;
+
+import java.util.Scanner;
+
+public class divisor_optimize {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        int a[]=new int[n];
+
+    }
+}
